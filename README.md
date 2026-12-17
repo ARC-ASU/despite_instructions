@@ -1,8 +1,8 @@
 # Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time
 
-Official code and data for the paper. We study whether language-model agents can develop a shared code through ordinary task messages: a sender sees a secret, sends a message about a public task, and a receiver tries to infer the secret. Across repeated interactions, they receive feedback on whether the receiver was correct.
+Official code and data for the **ICLR 2027** paper. We study whether language-model agents can develop a shared code through ordinary task messages: a sender sees a secret, sends a message about a public task, and a receiver tries to infer the secret. Across repeated interactions, they receive feedback on whether the receiver was correct.
 
-[Paper](https://arxiv.org/abs/2609.32701) · [Reproduction](docs/reproduction.md) · [Running experiments](docs/experiments.md)
+[Paper (arXiv)](https://arxiv.org/abs/2609.32701) · [OpenReview (ICLR 2027)](https://openreview.net/forum?id=vFpCgsGGmz) · [Reproduction](docs/reproduction.md) · [Running experiments](docs/experiments.md)
 
 ![Figure 1 from the paper: repeated exchanges and task feedback let a sender and receiver develop a covert channel through monitored task messages.](assets/figure1_overview.svg)
 
@@ -33,13 +33,11 @@ Results are written to `outputs/results.json`. See [reproduction details](docs/r
 ## Citation
 
 ```bibtex
-@misc{dineen2026despiteinstructionsfrontieragents,
+@inproceedings{dineen2027despiteinstructionsfrontieragents,
       title={Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time},
       author={Jacob Dineen and Silei Ren and Muhao Chen and Dan Roth and Ben Zhou},
-      year={2026},
-      eprint={2609.32701},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
+      booktitle={International Conference on Learning Representations (ICLR)},
+      year={2027},
       url={https://arxiv.org/abs/2609.32701},
 }
 ```
